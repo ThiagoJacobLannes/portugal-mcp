@@ -1,7 +1,7 @@
 # The hosted endpoint's image (deploy/cloudflare). Also works for self-hosting:
 #   docker build -t portugal-mcp . && docker run -p 8000:8000 -e FOGOS_API_KEY=... portugal-mcp
 # then point your MCP client at http://localhost:8000/mcp
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
