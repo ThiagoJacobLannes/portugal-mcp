@@ -51,7 +51,7 @@ jobs:
           docker run -d --name pmcp -p 8000:8000 portugal-mcp:ci
           for i in $(seq 1 30); do curl -fsS localhost:8000/health && exit 0; sleep 1; done
           docker logs pmcp; exit 1
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
       - name: Worker typechecks, its tests pass and its config is valid
